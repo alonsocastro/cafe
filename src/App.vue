@@ -72,7 +72,7 @@ const features = [
 </script>
 
 <template>
-  <div class="min-h-screen bg-gradient-to-br from-orange-50 via-orange-100 to-red-50 dark:from-orange-950 dark:via-red-950 dark:to-black transition-colors duration-500">
+  <div class="min-h-screen bg-gradient-to-br from-orange-100 via-orange-200 to-orange-300 dark:from-orange-900 dark:via-orange-950 dark:to-black transition-colors duration-500">
     <MegaMenu />
     <SidebarMenu />
 
