@@ -1,0 +1,25 @@
+{
+    "companyName": "Example Corp",
+    "branding": {
+        "primaryColor": "#C41230",
+        "secondaryColor": "#A50F28",
+        "accentColor": "#FEE2E2",
+        "logoUrl": "/assets/logo.png",
+        "fontFamily": "Inter, sans-serif"
+    },
+    "modules": {
+        "dashboard": true,
+        "catalog": true,
+        "orderEntry": true,
+        "rewards": true,
+        "invoices": true
+    },
+    "footer": {
+        "contactEmail": "ayuda@example.com",
+        "social": [
+            "instagram",
+            "facebook",
+            "whatsapp"
+        ]
+    }
+}

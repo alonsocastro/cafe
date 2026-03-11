@@ -1,0 +1,42 @@
+export const products = [
+    {
+        id: 'VINC-001',
+        name: 'Origen Antioquia - Tueste Medio',
+        description: 'Café balanceado con notas a chocolate y cítricos suaves.',
+        price: 35000,
+        origin: 'Sonson, Antioquia',
+        roast: 'Medio',
+        profile: 'Chocolate, Naranja, Caramelo',
+        image: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&q=80&w=800',
+    },
+    {
+        id: 'VINC-002',
+        name: 'Reserva Especial - Tueste Oscuro',
+        description: 'Cuerpo robusto y dulzor intenso tipo melaza.',
+        price: 38000,
+        origin: 'Jardín, Antioquia',
+        roast: 'Oscuro',
+        profile: 'Cacao, Nuez, Melaza',
+        image: 'https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&q=80&w=800',
+    },
+    {
+        id: 'VINC-003',
+        name: 'Montaña Fría - Geisha',
+        description: 'Varietal exótico con perfil floral y elegancia suprema.',
+        price: 75000,
+        origin: 'Urrao, Antioquia',
+        roast: 'Claro',
+        profile: 'Jazmín, Durazno, Té Verde',
+        image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=800',
+    },
+    {
+        id: 'VINC-004',
+        name: 'Café de Autor - Honey Process',
+        description: 'Procesamiento artesanal que resalta el dulzor natural del grano.',
+        price: 45000,
+        origin: 'Andes, Antioquia',
+        roast: 'Medio',
+        profile: 'Miel, Pera, Vainilla',
+        image: 'https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&q=80&w=800',
+    }
+];

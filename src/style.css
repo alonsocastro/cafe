@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&family=Playfair+Display:wght@700;900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-coffee-deep: #0B3D91;
+  --color-coffee-sand: #F4F7FB;
+  --color-coffee-green: #10B981;
+  --color-coffee-gold: #F59E0B;
+
+  --radius-premium: 2.5rem;
+
+  --font-display: "Playfair Display", serif;
+  --font-body: Montserrat, sans-serif;
+}
+
+@layer base {
+  :root {
+    font-family: var(--font-body, 'Montserrat'), sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+
+    color-scheme: light dark;
+    color: var(--color-coffee-deep);
+    background-color: var(--color-coffee-sand);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-premium {
+    font-family: var(--font-display, 'Playfair Display'), serif;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background-image: radial-gradient(circle at 10% 20%, rgba(212, 175, 55, 0.25), transparent 40%),
+      radial-gradient(circle at 80% 0%, rgba(62, 39, 35, 0.35), transparent 50%),
+      linear-gradient(180deg, var(--color-coffee-sand), #fdf6e3 45%, var(--color-coffee-deep));
+    background-attachment: fixed;
+    color: var(--color-coffee-deep);
+    transition: background 0.5s ease, color 0.3s ease;
+  }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.premium-card {
+  @apply rounded-premium border border-white/20 shadow-xl;
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.btn-premium {
+  @apply px-8 py-3 bg-coffee-deep text-coffee-sand rounded-full font-bold transition-all hover:bg-coffee-gold hover:scale-105 active:scale-95;
+}
+
+.hero-decor {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 999px;
+  filter: blur(80px);
+  opacity: 0.7;
+  mix-blend-mode: screen;
+}
+
+.hero-decor--warm {
+  background: radial-gradient(circle, #d4af37, #ffcc80 60%, transparent 70%);
+  top: -80px;
+  right: -40px;
+}
+
+.hero-decor--cool {
+  background: radial-gradient(circle, #2e7d32, #0c4a36 60%, transparent 70%);
+  bottom: -100px;
+  left: -60px;
+}
+
+.stat-card {
+  @apply rounded-[2rem] border border-white/20 bg-white/80 shadow-[0_30px_60px_rgba(9,3,1,0.35)] backdrop-blur dark:border-white/10 dark:bg-coffee-deep/40;
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Alonso",
+  "displayName": "Alonso",
+  "tagline": "Portal Alonso",
+  "vibe": "Moderno / Profesional",
+  "modules": ["Dashboard", "Catalog", "Orders"],
+  "colors": {
+    "deep": "#0B3D91",
+    "sand": "#F4F7FB",
+    "green": "#10B981",
+    "gold": "#F59E0B"
+  }
+}
